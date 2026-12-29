@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://cleitonmq26-byte.github.io/decorando27/sitemap.xml
